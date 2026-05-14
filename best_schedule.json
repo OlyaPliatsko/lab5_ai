@@ -1,0 +1,344 @@
+{
+    "1-А": [
+        {
+            "day": "Понеділок",
+            "lessons": [
+                {
+                    "lesson_number": 1,
+                    "subject": "Математика",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 2,
+                    "subject": "Я досліджую світ",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 3,
+                    "subject": "Математика",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 4,
+                    "subject": "Я досліджую світ",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 5,
+                    "subject": "Читання",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                }
+            ]
+        },
+        {
+            "day": "Вівторок",
+            "lessons": [
+                {
+                    "lesson_number": 1,
+                    "subject": "Я досліджую світ",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 2,
+                    "subject": "Математика",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 3,
+                    "subject": "Математика",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 4,
+                    "subject": "Українська мова",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 5,
+                    "subject": "Англійська мова",
+                    "teacher": "Михайлишин",
+                    "room": "Кабінет 1-А"
+                }
+            ]
+        },
+        {
+            "day": "Середа",
+            "lessons": [
+                {
+                    "lesson_number": 1,
+                    "subject": "Англійська мова",
+                    "teacher": "Михайлишин",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 2,
+                    "subject": "Українська мова",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 3,
+                    "subject": "Музика",
+                    "teacher": "Кравчук",
+                    "room": "Музичний кабінет"
+                },
+                {
+                    "lesson_number": 4,
+                    "subject": "Читання",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 5,
+                    "subject": "Читання",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                }
+            ]
+        },
+        {
+            "day": "Четвер",
+            "lessons": [
+                {
+                    "lesson_number": 1,
+                    "subject": "Українська мова",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 2,
+                    "subject": "Музика",
+                    "teacher": "Кравчук",
+                    "room": "Музичний кабінет"
+                },
+                {
+                    "lesson_number": 3,
+                    "subject": "Фізкультура",
+                    "teacher": "Михайлишин",
+                    "room": "Спортзал"
+                },
+                {
+                    "lesson_number": 4,
+                    "subject": "Українська мова",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 5,
+                    "subject": "Читання",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                }
+            ]
+        },
+        {
+            "day": "П’ятниця",
+            "lessons": [
+                {
+                    "lesson_number": 1,
+                    "subject": "Математика",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 2,
+                    "subject": "Англійська мова",
+                    "teacher": "Михайлишин",
+                    "room": "Кабінет 1-А"
+                },
+                {
+                    "lesson_number": 3,
+                    "subject": "Фізкультура",
+                    "teacher": "Михайлишин",
+                    "room": "Спортзал"
+                },
+                {
+                    "lesson_number": 4,
+                    "subject": "Українська мова",
+                    "teacher": "Ковальчук",
+                    "room": "Кабінет 1-А"
+                }
+            ]
+        }
+    ],
+    "1-Б": [
+        {
+            "day": "Понеділок",
+            "lessons": [
+                {
+                    "lesson_number": 1,
+                    "subject": "Англійська мова",
+                    "teacher": "Михайлишин",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 2,
+                    "subject": "Українська мова",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 3,
+                    "subject": "Читання",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 4,
+                    "subject": "Музика",
+                    "teacher": "Кравчук",
+                    "room": "Музичний кабінет"
+                },
+                {
+                    "lesson_number": 5,
+                    "subject": "Математика",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                }
+            ]
+        },
+        {
+            "day": "Вівторок",
+            "lessons": [
+                {
+                    "lesson_number": 1,
+                    "subject": "Фізкультура",
+                    "teacher": "Михайлишин",
+                    "room": "Спортзал"
+                },
+                {
+                    "lesson_number": 2,
+                    "subject": "Музика",
+                    "teacher": "Кравчук",
+                    "room": "Музичний кабінет"
+                },
+                {
+                    "lesson_number": 3,
+                    "subject": "Українська мова",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 4,
+                    "subject": "Я досліджую світ",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 5,
+                    "subject": "Математика",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                }
+            ]
+        },
+        {
+            "day": "Середа",
+            "lessons": [
+                {
+                    "lesson_number": 1,
+                    "subject": "Я досліджую світ",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 2,
+                    "subject": "Я досліджую світ",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 3,
+                    "subject": "Англійська мова",
+                    "teacher": "Михайлишин",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 4,
+                    "subject": "Читання",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 5,
+                    "subject": "Математика",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                }
+            ]
+        },
+        {
+            "day": "Четвер",
+            "lessons": [
+                {
+                    "lesson_number": 1,
+                    "subject": "Українська мова",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 2,
+                    "subject": "Англійська мова",
+                    "teacher": "Михайлишин",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 3,
+                    "subject": "Читання",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 4,
+                    "subject": "Українська мова",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 5,
+                    "subject": "Математика",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                }
+            ]
+        },
+        {
+            "day": "П’ятниця",
+            "lessons": [
+                {
+                    "lesson_number": 1,
+                    "subject": "Українська мова",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 2,
+                    "subject": "Математика",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 3,
+                    "subject": "Читання",
+                    "teacher": "Шевченко",
+                    "room": "Кабінет 1-Б"
+                },
+                {
+                    "lesson_number": 4,
+                    "subject": "Фізкультура",
+                    "teacher": "Михайлишин",
+                    "room": "Спортзал"
+                }
+            ]
+        }
+    ]
+}
